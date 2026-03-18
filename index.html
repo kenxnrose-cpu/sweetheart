@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>To my favorite ball of energy</title>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;700&family=Comic+Neue:wght@700&display=swap" rel="stylesheet"/>
+<style>
+:root {
+--khaki-main: #A7B59D;
+--khaki-light: #D4E0CC;
+--khaki-dark: #8A9A5B;
+--accent: #E07A9A;
+--text: #4A5D3F;
+--white: #FDFDFD;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Quicksand', sans-serif;
+background: linear-gradient(135deg, var(--khaki-light) 0%, var(--khaki-main) 100%);
+color: var(--text);
+min-height: 100vh;
+padding: 40px 20px;
+overflow-x: hidden;
+position: relative;
+}
+
+h1 {
+font-family: 'Comic Neue', cursive;
+font-size: 3.5rem;
+color: var(--khaki-dark);
+text-align: center;
+margin-bottom: 20px;
+text-shadow: 4px 4px 0 var(--white);
+animation: bounce 4s infinite ease-in-out;
+}
+
+.subtitle {
+text-align: center;
+font-size: 1.5rem;
+margin-bottom: 50px;
+color: var(--accent);
+font-weight: 600;
+letter-spacing: 1px;
+}
+
+.characters {
+text-align: center;
+margin: 60px 0;
+position: relative;
+height: 220px;
+}
+
+.char {
+position: absolute;
+width: 180px;
+height: 180px;
+background-size: contain;
+background-repeat: no-repeat;
+background-position: center;
+animation: float 7s ease-in-out infinite;
+}
+
+.char.left {
+left: 20%;
+background-image: url('https://thumbs.dreamstime.com/b/cute-flat-style-illustration-green-frog-sitting-big-eyes-simple-details-ideal-children-s-books-educational-403728130.jpg');
+animation-delay: 0s;
+}
+
+.char.right {
+right: 20%;
+background-image: url('https://thumbs.dreamstime.com/b/cute-bunny-cartoon-character-illustration-kids-adorable-rabbit-wearing-dress-flat-illustration-cute-bunny-character-427174763.jpg');
+animation-delay: 3.5s;
+}
+
+.heart-connect {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+width: 140px;
+height: 140px;
+background: radial-gradient(circle, var(--accent) 30%, transparent 70%);
+border-radius: 50%;
+opacity: 0.7;
+animation: pulse-glow 3s infinite ease-in-out;
+z-index: -1;
+}
+
+.container {
+max-width: 1000px;
+margin: 0 auto;
+}
+
+.notes-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 30px;
+}
+
+.note {
+background: var(--white);
+border-radius: 30px;
+padding: 32px 28px;
+box-shadow: 0 12px 35px rgba(74,93,63,0.18);
+border: 5px solid var(--khaki-dark);
+position: relative;
+transform: rotate(3deg);
+transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+overflow: hidden;
+}
+
+.note:nth-child(even) { transform: rotate(-3deg); }
+
+.note:hover {
+transform: translateY(-15px) rotate(0deg) scale(1.05);
+box-shadow: 0 25px 50px rgba(74,93,63,0.3);
+}
+
+.note h3 {
+color: var(--accent);
+font-size: 1.7rem;
+margin-bottom: 16px;
+font-weight: 700;
+}
+
+.note p {
+font-size: 1.2rem;
+line-height: 1.6;
+}
+
+.signature {
+text-align: center;
+margin-top: 80px;
+font-size: 1.6rem;
+color: var(--khaki-dark);
+font-style: italic;
+text-shadow: 2px 2px 0 var(--white);
+}
+
+/* Floating heart particles */
+.heart {
+position: absolute;
+font-size: 2.5rem;
+color: var(--accent);
+opacity: 0;
+pointer-events: none;
+animation: drift 18s linear infinite;
+z-index: -2;
+}
+
+/* Spotify background player */
+.spotify-player {
+position: fixed;
+bottom: 20px;
+left: 50%;
+transform: translateX(-50%);
+width: 300px;
+height: 80px;
+opacity: 0.85;
+border-radius: 20px;
+overflow: hidden;
+box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+z-index: 10;
+transition: opacity 0.4s;
+}
+
+.spotify-player:hover {
+opacity: 1;
+}
+
+@keyframes bounce {
+0%, 100% { transform: translateY(0); }
+50% { transform: translateY(-20px); }
+}
+
+@keyframes float {
+0%, 100% { transform: translateY(0) rotate(0deg); }
+50% { transform: translateY(-40px) rotate(6deg); }
+}
+
+@keyframes pulse-glow {
+0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.6; }
+50% { transform: translate(-50%, -50%) scale(1.25); opacity: 0.9; }
+}
+
+@keyframes drift {
+0% { transform: translateY(120vh) translateX(-50%) rotate(0deg); opacity: 0; }
+10% { opacity: 0.8; }
+90% { opacity: 0.8; }
+100% { transform: translateY(-20vh) translateX(50%) rotate(720deg); opacity: 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- Floating hearts -->
+<div class="heart" style="left:12%; animation-delay:0s;">♡</div>
+<div class="heart" style="left:28%; animation-delay:3s;">♡</div>
+<div class="heart" style="left:45%; animation-delay:7s;">♡</div>
+<div class="heart" style="left:68%; animation-delay:11s;">♡</div>
+<div class="heart" style="left:85%; animation-delay:15s;">♡</div>
+
+<h1>To my favorite ball of energy</h1>
+<p class="subtitle">Even miles apart, you make every day brighter and bouncier ♡</p>
+
+<div class="characters">
+<div class="char left"></div>
+<div class="heart-connect"></div>
+<div class="char right"></div>
+</div>
+
+<div class="container">
+<div class="notes-grid">
+
+<div class="note">
+<h3>Your endless energy</h3>
+<p>You’re like a little sunbeam that never runs out of battery. Even on video calls at 2 a.m., you still have that sparkle that makes me smile like an idiot.</p>
+</div>
+
+<div class="note">
+<h3>How sweet you are</h3>
+<p>The way you send random "thinking of you" messages or voice notes with silly giggles — it melts me every single time. Pure sweetness overload!</p>
+</div>
+
+<div class="note">
+<h3>Your laugh is contagious</h3>
+<p>When you burst out laughing at the dumbest things I say, I can’t help but laugh too. It’s my favorite sound in the whole world, even through a phone speaker.</p>
+</div>
+
+<div class="note">
+<h3>You make distance feel smaller</h3>
+<p>Even though we’re so far apart, the way you share your day, your dreams, your snacks… it feels like you’re right here hugging me.</p>
+</div>
+
+<div class="note">
+<h3>Your little chaotic moments</h3>
+<p>Tripping over nothing, sending 10 voice messages in a row, forgetting what you were saying mid-sentence — I love every hyper, adorable bit of it.</p>
+</div>
+
+<div class="note">
+<h3>Just… you</h3>
+<p>All the little things. The way you scrunch your nose, how excited you get about tiny joys, how you make me feel so safe and wanted. I’m so lucky you’re mine.</p>
+</div>
+
+</div>
+
+<p class="signature">Forever cheering you on from afar,<br>Your #1 fan</p>
+</div>
+
+<!-- Spotify background player (compact, bottom center) -->
+<div class="spotify-player">
+<iframe style="border-radius:16px;"
+src="https://open.spotify.com/embed/track/7zFfvt5zP2ofYeiGq8Yd3O?utm_source=generator"
+width="100%"
+height="100%"
+frameBorder="0"
+allowfullscreen=""
+allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+loading="lazy"></iframe>
+</div>
+
+</body>
+</html>
